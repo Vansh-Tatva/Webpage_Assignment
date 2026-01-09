@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/custom.js"></script>
+</head>
+
+<body>
+
+    <div class="px-2 py-2">
+
+        <nav class="navbar bg-white sticky-top py-2 py-md-3">
+            <div class="container-fluid p-0">
+
+                <div class="d-flex w-100">
+
+                    <!-- LEFT -->
+                    <div class="nav-left d-flex align-items-center px-2 px-md-5">
+
+                        <button class="btn me-2 p-1 d-md-none" id="toggleBtn">
+                            <img src="Images/menu-bar.svg" class="icon-sm">
+                        </button>
+
+                        <a href="InnerPage.html">
+                        <img src="Images/logo.svg" class="logo-sm">
+                    </a>
+
+                    </div>
+
+                    <!-- RIGHT -->
+                    <div class="nav-right flex-grow-1 d-flex justify-content-between align-items-center px-2 px-md-4">
+
+                        <!-- Search -->
+                        <div class="d-flex align-items-center ms-2">
+                            <img src="Images/search-icon.svg" class="icon-sm">
+                            <span class="ms-2 fs-6 fs-md-5 d-none d-md-inline">
+                                Search
+                            </span>
+                        </div>
+
+                        <!-- Profile -->
+                        <div class="d-flex align-items-center">
+
+                            <img src="Images/notification-icon.svg" class="icon-sm mx-2">
+
+                            <img src="Images/profile.png" class="profile-sm rounded-circle mx-2">
+
+                            <span class="d-none d-md-inline fs-6 fs-md-5">John Doe</span>
+
+                            <img src="Images/downward-arrow.svg" class="icon-sm ms-2">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </nav>
+
+
+
+
+        <div class="d-flex">
+
+            <!-- SIDEBAR -->
+            <aside id="sidebar">
+                <ul class="nav flex-column p-4 sidebar-menu list-unstyled">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-muted d-flex align-items-center" href="DashboardPage.html">
+                            <img src="Images/dashboard-default.svg" class="menu-icon me-2">
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active d-flex align-items-center" href="InnerPage.html">
+                            <img src="Images/graph-active.svg" class="menu-icon me-2">
+                            <span>Analysis</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-muted d-flex align-items-center" href="#">
+                            <img src="Images/inbox-default.svg" class="menu-icon me-2">
+                            <span>Inbox</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-muted d-flex align-items-center" href="#">
+                            <img src="Images/clock-default.svg" class="menu-icon me-2">
+                            <span>History</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-muted d-flex align-items-center" href="#">
+                            <img src="Images/user-default.svg" class="menu-icon me-2">
+                            <span>User</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-muted d-flex align-items-center" href="#">
+                            <img src="Images/maintenance-default.svg" class="menu-icon me-2">
+                            <span>Maintenance</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-muted d-flex align-items-center" href="#">
+                            <img src="Images/setting-default.svg" class="menu-icon me-2">
+                            <span>Setting</span>
+                        </a>
+                    </li>
+
+                </ul>
+            </aside>
+
+            <main class="flex-grow-1 p-5 overflow-auto">
+                <div class="hero-section w-100">
+                    <div>
+                        <div class="fs-3 fw-medium">Analysis</div>
+                    </div>
+
+                    <div class="card border border-0">
+                        <h3>One Column</h3>
+
+                        <div class="form-group">
+                            <input type="text" placeholder="Name">
+                        </div>
+
+                        <div class="form-group select-wrapper">
+                            <select>
+                                <option selected disabled>Dropdown</option>
+                                <option>Option 1</option>
+                                <option>Option 2</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea placeholder="Multiple line"></textarea>
+                        </div>
+                    </div>
+
+                   
+
+                    <div class="card border border-0">
+                        <h3>Two Column</h3>
+
+                        <div class="grid-2">
+                            <input type="text" placeholder="Name">
+
+                            <div class="floating">
+                                <label>Username</label>
+                                <input type="text" value="John Doe">
+                            </div>
+
+                            <input type="password" placeholder="Password">
+
+                            <div class="select-wrapper">
+                                <select>
+                                    <option selected disabled>Dropdown</option>
+                                    <option>A</option>
+                                    <option>B</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card border border-0">
+                        <h3>Three Column</h3>
+
+                        <div class="grid-3">
+                            <div class="floating focus">
+                                <label>Focus</label>
+                                <input type="text" autofocus>
+                            </div>
+
+                            <div class="floating">
+                                <label>Password</label>
+                                <input type="password" value="tempvalue">
+                            </div>
+
+                            <div class="floating disabled">
+                                <label>Disabled</label>
+                                <input type="text" value="John Doe" disabled>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card border border-0">
+                        <h3>Four Column</h3>
+
+                        <div class="grid-4">
+
+                            <div class="floating focus">
+                                <label>Designation</label>
+                                <input type="text" value="UI Designer">
+                            </div>
+
+                            <div>
+                                <input type="text" placeholder="Name">
+                            </div>
+
+                            <div class="floating">
+                                <label>Username</label>
+                                <input type="text" value="John Doe">
+                            </div>
+
+                            <div class="select-wrapper">
+                                <select>
+                                    <option selected disabled>Select</option>
+                                    <option>A</option>
+                                    <option>B</option>
+                                </select>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="card border border-0">
+
+                        <h3>Other Design Elements</h3>
+
+                        <!-- File Upload -->
+                        <div class="element-block">
+                            <label class="section-label fs-4 fw-medium">File Upload</label>
+
+                            <div class="upload-box">
+                                <label class="upload-btn">
+                                    <input type="file" hidden>
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <div class="upload"><img src="Images/cloud-upload-icon.svg" alt="">
+                                        </div>
+                                        <div>Upload</div>
+                                    </div>
+                                </label>
+                                <span class="file-text fs-6">No item selected</span>
+                            </div>
+                        </div>
+
+                        <!-- Radio -->
+                        <div class="element-block">
+                            <label class="section-label fs-4 fw-medium">Radio Button</label>
+                            <div class="inline-options">
+
+                                <label class="option-item fs-6">
+                                    <input type="radio" name="r">
+                                    <span>Option 1</span>
+                                </label>
+                            
+                                <label class="option-item fs-6">
+                                    <input type="radio" name="r" checked>
+                                    <span>Option 2</span>
+                                </label>
+                            
+                            </div>
+                        </div>
+
+                        <!-- Checkbox -->
+                        <div class="element-block">
+                            <label class="section-label fs-4 fw-medium">Checkbox</label>
+                            <div class="inline-options">
+                        
+                                <label class="option-item fs-6">
+                                    <input type="checkbox">
+                                    <span>Option 1</span>
+                                </label>
+                            
+                                <label class="option-item fs-6">
+                                    <input type="checkbox" checked>
+                                    <span>Option 2</span>
+                                </label>
+                            
+                            </div>
+                        </div>
+
+
+                        <!-- Snackbar -->
+                        <div class="element-block">
+                            <label class="section-label fs-4 fw-medium">Snackbar</label>
+
+                            <div class="snack-grid">
+                                <div class="snack error">
+                                    <img src="Images/error-icon.svg" class="snack-icon">
+                                    <span>This is an error Message</span>
+                                </div>
+
+                                <div class="snack info">
+                                    <img src="Images/info-icon.svg" class="snack-icon">
+                                    <span>This is an information message!</span>
+                                </div>
+
+                                <div class="snack warn">
+                                    <img src="Images/warning-icon.svg" class="snack-icon">
+                                    <span>This is a warning message!</span>
+                                </div>
+
+                                <div class="snack success">
+                                    <img src="Images/success-icon.svg" class="snack-icon">
+                                    <span>This is a Success message!</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- CTA -->
+                        <div class="element-block">
+                            <label class="section-label fs-4 fw-medium">Call to action</label>
+
+                            <div class="inline d-none d-md-block">
+                                <button class="btn bg-danger text-white px-4 py-2 rounded-pill me-3">Primary</button>
+                                <button class="btn border border-danger outline text-danger px-4 py-2 rounded-pill">Secondary</button>
+                            </div>
+
+                            <div class="inline d-block d-md-none">
+                                <button class="btn bg-danger text-white px-3 py-1 rounded-pill me-1">Primary</button>
+                                <button class="btn border border-danger outline text-danger px-3 py-1 rounded-pill">Secondary</button>
+                            </div>
+                        </div>
+
+                        <!-- Tabs -->
+                        <div class="element-block">
+                            <label class="section-label fs-4 fw-medium">Tabs</label>
+
+                            <div class="tabs">
+                                <span class="active fs-6">Tab 1</span>
+                                <span class="fs-6">Tab 2</span>
+                                <span class="fs-6">Tab 3</span>
+                            </div>
+
+                            <!-- Mobile hide -->
+                            <p class="tab-content d-none d-md-block fs-6"> 
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora eos quod quo error
+                                expedita corporis earum quas eum suscipit, debitis numquam impedit dolor nihil
+                                accusantium placeat et minus quisquam vitae iure amet. Vitae libero, dolore delectus
+                                quam eum iure, nisi sit numquam accusantium voluptate repudiandae distinctio temporibus
+                                officiis nostrum impedit unde nobis atque, maiores excepturi provident assumenda.
+                                Quisquam sint commodi accusamus totam. Non assumenda alias consequuntur sunt? Nulla
+                                expedita eveniet iure repudiandae impedit praesentium deleniti a officia, laboriosam
+                                corporis ut quia officiis iste, dolore illum architecto et vel labore, sunt magni
+                                asperiores non! Vero, veritatis.
+                            </p>
+
+                            <p class="tab-content d-block d-md-none fs-6">
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolore laudantium placeat iste quas. Odio iste voluptatibus, magnam corporis in perferendis exercitationem neque est explicabo sapiente obcaecati, quae, corrupti cumque mollitia. Accusamus nam unde, provident numquam sunt quae molestias similique voluptatem.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </main>
+
+        </div>
+    </div>
+</body>
+
+</html>
