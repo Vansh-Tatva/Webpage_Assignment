@@ -51,7 +51,6 @@
     transition: .3s;
 }
 
-/* nav item spacing */
 .sidebar-menu .nav-link {
     display: flex;
     align-items: center;
@@ -60,19 +59,16 @@
     font-size: 15px;
 }
 
-/* icons */
 .menu-icon {
     width: 22px;
     height: 22px;
     flex-shrink: 0;
 }
 
-/* text */
 .sidebar-menu span {
     white-space: nowrap;
 }
 
-/* active */
 .nav-link.active {
     background: #FFF3F4;
     color: #C8242F;
@@ -85,10 +81,8 @@
     margin: 30px 0;
 }
 
-/* Box */
 .box-container .boxes {
     width: 100%;
-    /* 🔥 fluid */
     height: 116px;
     background: #fff;
     border-radius: 7px;
@@ -99,9 +93,6 @@
     font-weight: 500
 }
 
-
-
-
 .hero-section {
     width: 100%;
     min-height: 100%;
@@ -109,7 +100,6 @@
     padding: 50px;
 }
 
-/* Panels */
 .sales-panel,
 .country-panel {
     background: #fff;
@@ -117,7 +107,6 @@
     padding: 20px;
 }
 
-/* Title bar */
 .sales-title {
     display: flex;
     align-items: center;
@@ -139,15 +128,12 @@
     color: #C8242F;
 }
 
-/* Images */
 .data-graph img,
 .pie-chart img {
     max-width: 100%;
     height: auto;
 }
 
-
-/* Countries */
 .countries {
     display: grid;
     grid-template-columns: 2fr 1fr;
@@ -156,7 +142,6 @@
 }
 
 
-/* Country row */
 .country {
     display: flex;
     align-items: center;
@@ -164,7 +149,7 @@
     font-size: 14px;
 }
 
-/* Color dots */
+
 .circle {
     width: 12px;
     height: 12px;
@@ -195,7 +180,7 @@
     padding: 20px;
 }
 
-/* Header */
+
 .invoice-header {
     display: flex;
     justify-content: space-between;
@@ -211,12 +196,11 @@
     font-size: 14px;
 }
 
-/* Table */
+
 .invoice-table {
     width: 100%;
     border-collapse: collapse;
     min-width: 700px;
-    /* allows horizontal scroll */
 }
 
 .invoice-table th {
@@ -234,7 +218,6 @@
     white-space: nowrap;
 }
 
-/* Status */
 .status {
     padding: 4px 10px;
     border-radius: 5px;
@@ -304,8 +287,6 @@ select:focus {
 }
 
 
-/* Column 2 */
-
 .grid-2 {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -321,7 +302,6 @@ select:focus {
     padding-right: 30px;
 }
 
-/* FLOAT LABEL */
 .floating {
     position: relative;
 }
@@ -336,21 +316,17 @@ select:focus {
     color: #888;
 }
 
-/* FOCUS */
 .focus input {
     border-color: #ff4d4f;
 }
 
-/* DISABLED */
 .disabled input {
     border-style: dashed;
     color: #999;
 }
 
-/* SELECT ARROW */
 .select-wrapper select {
     color: #ADADAD;
-    /* appearance: none; */
 }
 
 .grid-4 {
@@ -358,16 +334,6 @@ select:focus {
     grid-template-columns: repeat(4, 1fr);
     column-gap: 50px;
 }
-
-/* .helper {
-    font-size: 12px;
-    color: #999;
-    margin-top: 4px;
-    display: block;
-}
- */
-
-
 
 /* 4 to Next Section */
 
@@ -384,7 +350,6 @@ select:focus {
     color: #3E3E3E;
 }
 
-/* UPLOAD */
 .upload-box {
     display: flex;
     align-items: center;
@@ -415,14 +380,12 @@ select:focus {
     align-items: center;
 }
 
-/* RED selection */
 .inline-options input[type="radio"],
 .inline-options input[type="checkbox"] {
     accent-color: #FF3B3B;
     cursor: pointer;
 }
 
-/* label spacing */
 .inline-options label {
     display: flex;
     align-items: center;
@@ -431,7 +394,6 @@ select:focus {
     cursor: pointer;
 }
 
-/* option item */
 .option-item {
     display: flex;
     align-items: center;
@@ -440,7 +402,6 @@ select:focus {
     cursor: pointer;
 }
 
-/* red selected */
 .option-item input {
     accent-color: #d32f2f;
     cursor: pointer;
@@ -448,14 +409,12 @@ select:focus {
 
 
 
-/* INLINE */
 .inline {
     display: flex;
     flex-direction: row;
     gap: 20px;
 }
 
-/* SNACKBAR */
 .snack-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -471,13 +430,11 @@ select:focus {
     gap: 8px;
 }
 
-/* ICON */
 .snack-icon {
     width: 16px;
     height: 16px;
 }
 
-/* COLORS */
 .error {
     border: 1px solid #FF3535;
     border-radius: 5px;
@@ -503,7 +460,6 @@ select:focus {
 }
 
 
-/* TABS */
 .tabs {
     display: flex;
     gap: 30px;
@@ -529,9 +485,10 @@ select:focus {
     line-height: 1.6;
 }
 
+
+
 /* Media Queries */
 
-/* Desktop */
 @media (min-width:1200px) {
 
     .hero-img {
@@ -548,7 +505,6 @@ select:focus {
     }
 }
 
-/* Laptop */
 @media (min-width:992px) and (max-width:1199px) {
 
     .hero-img {
@@ -571,7 +527,6 @@ select:focus {
     }
 }
 
-/* Tablet */
 @media (min-width:576px) and (max-width:991px) {
 
     .hero-img {
@@ -623,7 +578,6 @@ select:focus {
     }
 }
 
-/* Mobile */
 @media (max-width:575px) {
 
     
