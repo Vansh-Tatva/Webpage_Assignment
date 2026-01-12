@@ -412,7 +412,7 @@ select:focus {
 .inline {
     display: flex;
     flex-direction: row;
-    gap: 20px;
+    gap: 15rem;
 }
 
 .snack-grid {
@@ -503,6 +503,10 @@ select:focus {
     .box-container {
         grid-template-columns: repeat(5, 1fr);
     }
+
+    .main-margin{
+        margin-left: 40px;
+    }
 }
 
 @media (min-width:992px) and (max-width:1199px) {
@@ -525,6 +529,10 @@ select:focus {
     .box-container {
         grid-template-columns: repeat(3, 1fr);
     }
+
+    .main-margin{
+        margin-left: 30px;
+    }
 }
 
 @media (min-width:576px) and (max-width:991px) {
@@ -544,12 +552,8 @@ select:focus {
         font-weight: 600;
     }
 
-    .box-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .box-container {
-        grid-template-columns: 1fr;
+    .main-margin{
+        margin-left: 10px;
     }
     
     .hero-section {
@@ -563,13 +567,11 @@ select:focus {
         width: 100%;
     }
 
-
     .grid-3 {
         display: grid;
         grid-template-columns: 1fr;
         gap: 1.5rem;
     }
-
 
     .grid-4 {
         display: grid;
@@ -578,9 +580,22 @@ select:focus {
     }
 }
 
+@media (min-width:767px) and (max-width:991px){
+    
+    .box-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width:575px) and (max-width:767px){
+
+    .box-container {
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (max-width:575px) {
 
-    
     .main-text {
         font-size: 25px;
         font-weight: 300;
@@ -625,6 +640,10 @@ select:focus {
     
     .hero-section {
         padding: 15px;
+    }
+
+    .box-container {
+        grid-template-columns: 1fr;
     }
     
     .sales-title h3,
