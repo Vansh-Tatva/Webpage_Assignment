@@ -15,7 +15,7 @@
 
     <div class="px-2 py-2">
 
-        <nav class="navbar bg-white sticky-top py-2 py-md-3">
+        <nav class="navbar bg-white sticky-top py-2 py-md-3 mb-3">
             <div class="container-fluid p-0">
 
                 <div class="d-flex w-100">
@@ -35,17 +35,18 @@
                     <div class="nav-right flex-grow-1 d-flex justify-content-between align-items-center px-2 px-md-4">
 
                         <div class="d-flex align-items-center ms-2">
-                            <img src="Images/search-icon.svg" class="icon-sm">
-                            <span class="ms-2 fs-6 fs-md-5 d-none d-md-inline">
-                                Search
-                            </span>
+                            <form class="d-flex g-3" role="search">
+                                <img src="Images/search-icon.svg" class="icon-sm btn d-none d-md-inline" id="search-btn">
+                                <input class="form-control me-2 ms-2" type="search" placeholder="Search"
+                                    aria-label="Search" />
+                            </form>  
                         </div>
 
                         <div class="d-flex align-items-center">
 
-                            <img src="Images/notification-icon.svg" class="icon-sm mx-2">
+                            <img src="Images/notification-icon.svg" class="icon-sm icon-size mx-2">
 
-                            <img src="Images/profile.png" class="profile-sm rounded-circle mx-2">
+                            <img src="Images/profile.png" class="profile-sm icon-size rounded-circle mx-2">
 
                             <span class="d-none d-md-inline fs-6 fs-md-5">John Doe</span>
 
@@ -65,7 +66,7 @@
 
         <div class="d-flex">
 
-            <aside id="sidebar">
+            <aside id="sidebar" class="sidebar-margin">
                 <ul class="nav flex-column p-4 sidebar-menu list-unstyled">
 
                     <li class="nav-item">

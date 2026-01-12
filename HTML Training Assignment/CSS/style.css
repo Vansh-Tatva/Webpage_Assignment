@@ -33,11 +33,15 @@
 
 
 .icon-sm {
-    height: 30px;
+    height: 40px;
 }
 
 .logo-sm {
     height: 35px;
+}
+
+.icon-size{
+    height: 30px;
 }
 
 .profile-sm {
@@ -500,6 +504,10 @@ select:focus {
         max-width: 470px;
     }
 
+    .sidebar-margin{
+        margin-right: 40px;
+    }
+
     .box-container {
         grid-template-columns: repeat(5, 1fr);
     }
@@ -530,6 +538,10 @@ select:focus {
         grid-template-columns: repeat(3, 1fr);
     }
 
+    .sidebar-margin{
+        margin-right: 35px;
+    }
+
     .main-margin{
         margin-left: 30px;
     }
@@ -556,7 +568,15 @@ select:focus {
     .main-margin{
         margin-left: 10px;
     }
-    
+
+    .icon-size{
+        height: 25px;
+    }
+
+    .sidebar-margin{
+        margin-right: 20px;
+    }
+
     .hero-section {
         width: fit-content;
         padding: 30px;
@@ -581,7 +601,7 @@ select:focus {
     }
 }
 
-@media (min-width:767px) and (max-width:991px){
+@media (min-width:768px) and (max-width:991px){
 
     .box-container {
         grid-template-columns: repeat(2, 1fr);
@@ -616,7 +636,7 @@ select:focus {
     }
     
     .logo-sm {
-        height: 25px;
+        height: 20px;
     }
     
     .profile-sm {
@@ -638,7 +658,7 @@ select:focus {
     #sidebar.show {
         left: 0;
     }
-    
+
     main {
         padding: 0 !important;
     }
