@@ -5,10 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Analysis</title>
-    <link rel="stylesheet" href="CSS/style.css">
     <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="shortcut icon" href="Images/favicon.ico" type="image/x-icon">
     <script src="JS/bootstrap.bundle.min.js"></script>
     <script src="JS/custom.js"></script>
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
 
 <body>
@@ -130,9 +131,11 @@
                     <div class="card border border-0">
                         <h3>One Column</h3>
 
-                        <div class="form-group">
-                            <input type="text" placeholder="Name">
+                        <div class="form-floating mb-3 form-group">
+                            <input type="text" class="form-control" id="floatingInput" placeholder="Name">
+                            <label for="floatingInput">Name</label>
                         </div>
+                        
 
                         <div class="form-group select-wrapper">
                             <select>
@@ -153,14 +156,20 @@
                         <h3>Two Column</h3>
 
                         <div class="grid-2">
-                            <input type="text" placeholder="Name">
-
-                            <div class="floating">
-                                <label>Username</label>
-                                <input type="text" value="John Doe">
+                            <div class="form-floating">
+                                <input type="text" class="form-control" id="floatingInput" placeholder="Name">
+                                <label for="floatingInput">Name</label>
                             </div>
 
-                            <input type="password" placeholder="Password">
+                            <div class="form-floating">
+                                <input type="text" class="form-control" id="floatingInput" placeholder="Username">
+                                <label for="floatingInput">Username</label>
+                            </div>
+
+                            <div class="form-floating">
+                                <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                                <label for="floatingPassword">Password</label>
+                            </div>
 
                             <div class="select-wrapper">
                                 <select>
@@ -176,14 +185,14 @@
                         <h3>Three Column</h3>
 
                         <div class="grid-3">
-                            <div class="floating focus">
-                                <label>Focus</label>
-                                <input type="text" autofocus>
+                            <div class="form-floating">
+                                <input type="text" class="form-control" id="floatingInput" placeholder="Name">
+                                <label for="floatingInput">Name</label>
                             </div>
 
-                            <div class="floating">
-                                <label>Password</label>
-                                <input type="password" value="tempvalue">
+                            <div class="form-floating">
+                                <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                                <label for="floatingPassword">Password</label>
                             </div>
 
                             <div class="floating disabled">
@@ -198,18 +207,19 @@
 
                         <div class="grid-4">
 
-                            <div class="floating focus">
-                                <label>Designation</label>
-                                <input type="text" value="UI Designer">
+                            <div class="form-floating">
+                                <input type="text" class="form-control" id="floatingInput" placeholder="Designation" value="UI Designer">
+                                <label for="floatingInput">Designation</label>
                             </div>
 
-                            <div>
-                                <input type="text" placeholder="Name">
+                            <div class="form-floating">
+                                <input type="text" class="form-control" id="floatingInput" placeholder="Name">
+                                <label for="floatingInput">Name</label>
                             </div>
 
-                            <div class="floating">
-                                <label>Username</label>
-                                <input type="text" value="John Doe">
+                            <div class="form-floating">
+                                <input type="text" class="form-control" id="floatingInput" placeholder="Username">
+                                <label for="floatingInput">Username</label>
                             </div>
 
                             <div class="select-wrapper">
@@ -323,11 +333,23 @@
                         <div class="element-block">
                             <label class="section-label fs-4 fw-medium">Tabs</label>
 
-                            <div class="tabs">
+                            <!-- <div class="tabs">
                                 <span class="active fs-6">Tab 1</span>
                                 <span class="fs-6">Tab 2</span>
                                 <span class="fs-6">Tab 3</span>
-                            </div>
+                            </div> -->
+
+                            <ul class="nav nav-underline">
+                                <li class="nav-item">
+                                  <a class="nav-link active" aria-current="page" href="#">Tab 1</a>
+                                </li>
+                                <li class="nav-item">
+                                  <a class="nav-link text-muted" href="#">Tab 2</a>
+                                </li>
+                                <li class="nav-item">
+                                  <a class="nav-link text-muted" href="#">Tab 3</a>
+                                </li>
+                              </ul>
 
                             <!-- for Mobile hide -->
                             <p class="tab-content d-none d-md-block fs-6"> 
