@@ -13,8 +13,12 @@
 </head>
 
 <body>
+    
+    <div class="py-2">
+        
+        <div id="overlay"></div>
 
-    <div class="px-2 py-2">
+        <!-- Navbar -->
 
         <nav class="navbar bg-white sticky-top py-2 py-md-3">
             <div class="container-fluid p-0">
@@ -37,8 +41,8 @@
 
                         <div class="d-flex align-items-center ms-2">
                             <form class="d-flex g-3" role="search">
-                                <img src="Images/search-icon.svg" class="icon-sm btn d-none d-md-inline" id="search-btn">
-                                <input class="form-control me-2 ms-4" type="search" placeholder="Search"
+                                <img src="Images/search-icon.svg" class="icon-sm btn search-btn" id="search-btn">
+                                <input class="form-control me-2 ms-4 d-none d-sm-inline" type="search" placeholder="Search"
                                     aria-label="Search" />
                             </form> 
                         </div>
@@ -63,6 +67,8 @@
         </nav>
 
         <div class="d-flex">
+
+            <!-- Sidebar -->
 
             <aside id="sidebar">
                 <ul class="nav flex-column p-4 sidebar-menu list-unstyled fs-6">
@@ -119,6 +125,7 @@
                 </ul>
             </aside>
 
+            <!-- Main Section -->
 
             <main class="flex-grow-1 p-4 overflow-auto">
                 <div class="hero-section w-100">
@@ -126,7 +133,7 @@
                         <div class="fs-3 fw-medium">Dashboard</div>
                     </div>
                     <div class="box-container">
-                        <div class="boxes g-5">
+                        <div class="boxes">
                             <div class="icons">
                                 <img src="Images/star.svg" alt="" srcset="">
                             </div>
@@ -233,9 +240,6 @@
 
                         </div>
 
-
-
-
                         <div class="invoice-panel mt-4">
 
                             <div class="invoice-header mb-3">
@@ -252,7 +256,7 @@
                                             <th>COMPANY NAME</th>
                                             <th>EMAIL</th>
                                             <th>DUE DATE</th>
-                                            <th>STATUS</th>
+                                            <th class="text-center">STATUS</th>
                                             <th>AMOUNT</th>
                                         </tr>
                                     </thead>
@@ -263,7 +267,7 @@
                                             <td>Public Adjusting Firm</td>
                                             <td>georgia.young@example.com</td>
                                             <td>24 May, 2020</td>
-                                            <td><span class="status paid">Paid</span></td>
+                                            <td class="text-center"><span class="status paid">Paid</span></td>
                                             <td>$47,800</td>
                                         </tr>
 
@@ -272,7 +276,7 @@
                                             <td>Other</td>
                                             <td>jessica.hanson@example.com</td>
                                             <td>24 May, 2020</td>
-                                            <td><span class="status paid">Paid</span></td>
+                                            <td class="text-center"><span class="status paid">Paid</span></td>
                                             <td>$98,000</td>
                                         </tr>
 
@@ -281,7 +285,7 @@
                                             <td>Vendor</td>
                                             <td>alma.lawson@example.com</td>
                                             <td>8 Sep, 2020</td>
-                                            <td><span class="status paid">Paid</span></td>
+                                            <td class="text-center"><span class="status paid">Paid</span></td>
                                             <td>$20,900</td>
                                         </tr>
 
@@ -290,7 +294,7 @@
                                             <td>Property Management Company</td>
                                             <td>kenzi.lawson@example.com</td>
                                             <td>22 Oct, 2020</td>
-                                            <td><span class="status paid">Paid</span></td>
+                                            <td class="text-center"><span class="status paid">Paid</span></td>
                                             <td>$10,570</td>
                                         </tr>
 
@@ -299,7 +303,7 @@
                                             <td>Subcontractor Company</td>
                                             <td>jackson.graham@example.com</td>
                                             <td>1 Feb, 2020</td>
-                                            <td><span class="status failed">Failed</span></td>
+                                            <td class="text-center"><span class="status failed">Failed</span></td>
                                             <td>$10,200</td>
                                         </tr>
 
@@ -308,7 +312,7 @@
                                             <td>Mortgage Company</td>
                                             <td>felicia.reid@example.com</td>
                                             <td>22 Oct, 2020</td>
-                                            <td><span class="status pending">Pending</span></td>
+                                            <td class="text-center"><span class="status pending">Pending</span></td>
                                             <td>$12,600</td>
                                         </tr>
 
@@ -317,7 +321,7 @@
                                             <td>TPA</td>
                                             <td>dolores.chambers@example.com</td>
                                             <td>21 Sep, 2020</td>
-                                            <td><span class="status paid">Paid</span></td>
+                                            <td class="text-center"><span class="status paid">Paid</span></td>
                                             <td>$11,170</td>
                                         </tr>
 
@@ -326,7 +330,7 @@
                                             <td>Fire Department</td>
                                             <td>nevaeh.simmons@example.com</td>
                                             <td>17 Oct, 2020</td>
-                                            <td><span class="status failed">Failed</span></td>
+                                            <td class="text-center"><span class="status failed">Failed</span></td>
                                             <td>$28,000</td>
                                         </tr>
 
@@ -335,7 +339,7 @@
                                             <td>Insurance Carrier</td>
                                             <td>curtis.weaver@example.com</td>
                                             <td>21 Sep, 2020</td>
-                                            <td><span class="status paid">Paid</span></td>
+                                            <td class="text-center"><span class="status paid">Paid</span></td>
                                             <td>$10,000</td>
                                         </tr>
                                     </tbody>
