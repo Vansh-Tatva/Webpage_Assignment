@@ -1,5 +1,17 @@
 document.addEventListener("DOMContentLoaded", function () {
 
+    const mobileBtn = document.getElementById("mobileSearchBtn");
+    const searchBox = document.getElementById("mobileSearchBox");
+    const closeBtn = document.getElementById("closeSearch");
+
+    mobileBtn.addEventListener("click", () => {
+        searchBox.classList.remove("d-none");
+    });
+
+    closeBtn.addEventListener("click", () => {
+        searchBox.classList.add("d-none");
+    });
+
     const btn = document.getElementById("toggleBtn");
     const sidebar = document.getElementById("sidebar");
     const overlay = document.getElementById("overlay");
