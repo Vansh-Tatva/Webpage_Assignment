@@ -25,14 +25,14 @@
 
                 <div class="d-flex w-100">
 
-                    <div class="nav-left d-flex align-items-center px-2 px-md-5">
+                    <div class="nav-left d-flex align-items-center justify-content-evenly px-2">
 
-                        <button class="btn me-2 p-1 d-sm-none" id="toggleBtn">
+                        <button class="btn me-2 p-1k d-lg-none" id="toggleBtn">
                             <img src="Images/menu-bar.svg" class="icon-sm">
                         </button>
 
                         <a href="DashboardPage.html">
-                            <img src="Images/logo.svg" class="logo-sm">
+                            <img src="Images/logo.svg" class="logo-sm ps-lg-3">
                         </a>
 
                     </div>
@@ -62,8 +62,8 @@
                               <span class="close-search" id="closeSearch">✕</span>
                             </div>
                           
-                            <form class="d-none d-sm-flex">
-                              <input class="form-control" type="search" placeholder="Search">
+                            <form class="d-none d-sm-flex ms-lg-3">
+                              <input class="form-control ms-lg-4" type="search" placeholder="Search">
                             </form>
                           
                         </div>
@@ -76,7 +76,13 @@
 
                             <span class="d-none d-md-inline fs-6 fs-md-5">John Doe</span>
 
-                            <img src="Images/downward-arrow.svg" class="icon-sm ms-2">
+                            <button id="down-btn" class="btn border-0 ps-1"><img src="Images/downward-arrow.svg" class="icon-sm"></button>
+
+                            <div class="profile-dropdown d-none" id="profileDropdown">
+                                <div class="profile-name d-md-none p-1 p-md-0">John Doe</div>
+                                <hr class="d-md-none">
+                                <a href="LoginPage.html">Logout</a>
+                            </div>
 
                         </div>
 

@@ -15,7 +15,7 @@
 <body>
 
     <div class="py-2">
-        
+
         <div id="overlay"></div>
 
         <!-- Navbar -->
@@ -25,15 +25,15 @@
 
                 <div class="d-flex w-100">
 
-                    <div class="nav-left d-flex align-items-center px-2 px-md-5">
+                    <div class="nav-left d-flex align-items-center justify-content-evenly px-2">
 
-                        <button class="btn me-2 p-1 d-sm-none" id="toggleBtn">
+                        <button class="btn me-2 p-1k d-lg-none" id="toggleBtn">
                             <img src="Images/menu-bar.svg" class="icon-sm">
                         </button>
 
                         <a href="InnerPage.html">
-                        <img src="Images/logo.svg" class="logo-sm">
-                    </a>
+                            <img src="Images/logo.svg" class="logo-sm ps-lg-3">
+                        </a>
 
                     </div>
 
@@ -41,23 +41,20 @@
 
                         <div class="d-flex align-items-center ms-2 position-relative">
 
-                            <img src="Images/search-icon.svg"
-                                 class="icon-sm btn d-sm-none search-btn"
-                                 id="mobileSearchBtn">
-                          
+                            <img src="Images/search-icon.svg" class="icon-sm btn d-sm-none search-btn"
+                                id="mobileSearchBtn">
+
                             <div class="mobile-search d-none" id="mobileSearchBox">
-                          
-                              <input type="search"
-                                     class="form-control"
-                                     placeholder="Search...">
-                          
-                              <span class="close-search" id="closeSearch">✕</span>
+
+                                <input type="search" class="form-control" placeholder="Search...">
+
+                                <span class="close-search" id="closeSearch">✕</span>
                             </div>
-                          
-                            <form class="d-none d-sm-flex">
-                              <input class="form-control" type="search" placeholder="Search">
+
+                            <form class="d-none d-sm-flex ms-lg-4">
+                                <input class="form-control ms-lg-4" type="search" placeholder="Search">
                             </form>
-                          
+
                         </div>
 
                         <div class="d-flex align-items-center">
@@ -68,7 +65,13 @@
 
                             <span class="d-none d-md-inline fs-6 fs-md-5">John Doe</span>
 
-                            <img src="Images/downward-arrow.svg" class="icon-sm ms-2">
+                            <button id="down-btn" class="btn border-0 ps-1"><img src="Images/downward-arrow.svg" class="icon-sm"></button>
+
+                            <div class="profile-dropdown d-none" id="profileDropdown">
+                                <div class="profile-name d-md-none p-1 p-md-0">John Doe</div>
+                                <hr class="d-md-none">
+                                <a href="LoginPage.html">Logout</a>
+                            </div>
 
                         </div>
 
@@ -153,7 +156,7 @@
                             <input type="text" class="form-control" id="floatingInput" placeholder="Name">
                             <label for="floatingInput">Name</label>
                         </div>
-                        
+
 
                         <div class="form-group select-wrapper">
                             <select>
@@ -167,7 +170,7 @@
                             <textarea placeholder="Multiple line"></textarea>
                         </div>
                     </div>
-                   
+
                     <div class="card border border-0">
                         <h3>Two Column</h3>
 
@@ -183,7 +186,8 @@
                             </div>
 
                             <div class="form-floating">
-                                <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                                <input type="password" class="form-control" id="floatingPassword"
+                                    placeholder="Password">
                                 <label for="floatingPassword">Password</label>
                             </div>
 
@@ -207,7 +211,8 @@
                             </div>
 
                             <div class="form-floating">
-                                <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                                <input type="password" class="form-control" id="floatingPassword"
+                                    placeholder="Password">
                                 <label for="floatingPassword">Password</label>
                             </div>
 
@@ -224,7 +229,8 @@
                         <div class="grid-4">
 
                             <div class="form-floating">
-                                <input type="text" class="form-control" id="floatingInput" placeholder="Designation" value="UI Designer">
+                                <input type="text" class="form-control" id="floatingInput" placeholder="Designation"
+                                    value="UI Designer">
                                 <label for="floatingInput">Designation</label>
                             </div>
 
@@ -253,22 +259,20 @@
 
                         <h3>Other Design Elements</h3>
 
-                     
                         <div class="element-block">
                             <label class="section-label fs-4 fw-medium">File Upload</label>
 
                             <div class="upload-box">
-                                <label class="upload-btn">
-                                    <input type="file" hidden>
-                                    <div class="d-flex align-items-center justify-content-center">
-                                        <div class="upload"><img src="Images/cloud-upload-icon.svg" alt="">
-                                        </div>
-                                        <div>Upload</div>
-                                    </div>
+
+                                <label for="fileInput" class="upload-btn btn border-danger px-3 py-2 rounded-pill">
+                                    <img src="Images/cloud-upload-icon.svg" alt="">
+                                    <span>Upload</span>
                                 </label>
-                                <span class="file-text fs-6">No item selected</span>
+                                <input type="file" id="fileInput" class="file-input">
                             </div>
                         </div>
+
+
 
                         <div class="element-block">
                             <label class="section-label fs-4 fw-medium">Radio Button</label>
@@ -278,29 +282,29 @@
                                     <input type="radio" name="r">
                                     <span>Option 1</span>
                                 </label>
-                            
+
                                 <label class="option-item fs-6">
                                     <input type="radio" name="r" checked>
                                     <span>Option 2</span>
                                 </label>
-                            
+
                             </div>
                         </div>
 
                         <div class="element-block">
                             <label class="section-label fs-4 fw-medium">Checkbox</label>
                             <div class="inline-options">
-                        
+
                                 <label class="option-item fs-6">
                                     <input type="checkbox">
                                     <span>Option 1</span>
                                 </label>
-                            
+
                                 <label class="option-item fs-6">
                                     <input type="checkbox" checked>
                                     <span>Option 2</span>
                                 </label>
-                            
+
                             </div>
                         </div>
 
@@ -334,55 +338,68 @@
 
                         <div class="element-block">
                             <label class="section-label fs-4 fw-medium">Call to action</label>
+                        
+                            <div class="inline d-flex align-items-center gap-2 gap-md-3">
+                                <button class="btn cta-btn active px-3 py-1 px-md-4 py-md-2 rounded-pill">
+                                    Primary
+                                </button>
+                                <button class="btn cta-btn px-3 py-1 px-md-4 py-md-2 rounded-pill">
+                                    Secondary
+                                </button>
+                            </div>
+                        </div>
+                        
+<!-- 
+                        <div class="element-block">
+                            <label class="section-label fs-4 fw-medium">Call to action</label>
 
                             <div class="inline g-5 d-none d-md-block">
                                 <button class="btn bg-danger text-white px-4 py-2 rounded-pill me-3">Primary</button>
-                                <button class="btn border border-danger outline text-danger px-4 py-2 rounded-pill">Secondary</button>
+                                <button
+                                    class="btn border border-danger outline text-danger px-4 py-2 rounded-pill">Secondary</button>
                             </div>
 
                             <div class="inline d-block d-md-none">
                                 <button class="btn bg-danger text-white px-3 py-1 rounded-pill me-1">Primary</button>
-                                <button class="btn border border-danger outline text-danger px-3 py-1 rounded-pill">Secondary</button>
+                                <button
+                                    class="btn border border-danger outline text-danger px-3 py-1 rounded-pill">Secondary</button>
                             </div>
-                        </div>
+                        </div> -->
 
                         <div class="element-block">
                             <label class="section-label fs-4 fw-medium">Tabs</label>
 
-                            <!-- <div class="tabs">
-                                <span class="active fs-6">Tab 1</span>
-                                <span class="fs-6">Tab 2</span>
-                                <span class="fs-6">Tab 3</span>
-                            </div> -->
+                            <div class="tab">
+                                <button class="tablinks active2" onclick="tab(event, 'Tab-1')">Tab 1</button>
+                                <button class="tablinks" onclick="tab(event, 'Tab-2')">Tab 2</button>
+                                <button class="tablinks" onclick="tab(event, 'Tab-3')">Tab 3</button>
+                            </div>
 
-                            <ul class="nav nav-underline d-flex g-5">
-                                <li class="nav-item">
-                                  <a class="nav-link active" aria-current="page" href="#">Tab 1</a>
-                                </li>
-                                <li class="nav-item">
-                                  <a class="nav-link text-muted" href="#">Tab 2</a>
-                                </li>
-                                <li class="nav-item">
-                                  <a class="nav-link text-muted" href="#">Tab 3</a>
-                                </li>
-                              </ul>
+                            <div id="Tab-1" class="tabcontent">
+                                <span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorem, dignissimos!
+                                    Molestias veniam possimus voluptas laudantium nostrum deleniti aspernatur quaerat
+                                    quis, quidem quod id vel aliquid aperiam vero vitae in officia maxime maiores esse
+                                    assumenda nam voluptatibus reprehenderit fugiat! Rerum, laboriosam sint omnis
+                                    accusantium possimus repellendus corporis distinctio atque soluta architecto!</span>
+                            </div>
 
-                            <!-- for Mobile hide -->
-                            <p class="tab-content d-none d-md-block fs-6"> 
-                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora eos quod quo error
-                                expedita corporis earum quas eum suscipit, debitis numquam impedit dolor nihil
-                                accusantium placeat et minus quisquam vitae iure amet. Vitae libero, dolore delectus
-                                quam eum iure, nisi sit numquam accusantium voluptate repudiandae distinctio temporibus
-                                officiis nostrum impedit unde nobis atque, maiores excepturi provident assumenda.
-                                Quisquam sint commodi accusamus totam. Non assumenda alias consequuntur sunt? Nulla
-                                expedita eveniet iure repudiandae impedit praesentium deleniti a officia, laboriosam
-                                corporis ut quia officiis iste, dolore illum architecto et vel labore, sunt magni
-                                asperiores non! Vero, veritatis.
-                            </p>
+                            <div id="Tab-2" class="tabcontent">
+                                <span>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsa modi beatae quo,
+                                    blanditiis consectetur voluptate aspernatur veniam officiis, laboriosam nesciunt
+                                    accusantium dolor exercitationem et voluptatum excepturi eos sit, quidem
+                                    dignissimos.</span>
+                            </div>
 
-                            <p class="tab-content d-block d-md-none fs-6">
-                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolore laudantium placeat iste quas. Odio iste voluptatibus, magnam corporis in perferendis exercitationem neque est explicabo sapiente obcaecati, quae, corrupti cumque mollitia. Accusamus nam unde, provident numquam sunt quae molestias similique voluptatem.
-                            </p>
+                            <div id="Tab-3" class="tabcontent">
+                                <span>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Et aspernatur vero
+                                    sapiente saepe, illum beatae omnis voluptatum a porro esse quaerat iusto sit, eius
+                                    nisi ea, voluptate neque praesentium quisquam similique assumenda consequatur.
+                                    Incidunt quam ipsam temporibus laborum perferendis eligendi cum odio, fugit odit
+                                    maiores asperiores ad sapiente illo, culpa obcaecati velit possimus a? Nam
+                                    perspiciatis maiores dicta? Doloribus vel ab vero porro consectetur accusamus
+                                    veritatis fuga iusto illo tempore?</span>
+                            </div>
+
                         </div>
 
                     </div>

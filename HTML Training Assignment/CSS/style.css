@@ -112,6 +112,30 @@ body.no-scroll {
     background-color: blue;
 }
 
+.profile-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 160px;
+    background: #fff;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    z-index: 1000;
+}
+
+.profile-dropdown a {
+    display: block;
+    padding: 6px 8px;
+    color: #333;
+    text-decoration: none;
+}
+
+.profile-dropdown a:hover {
+    background: #f5f5f5;
+    border-radius: 4px;
+}
+
 /* Dashboard CSS */
 
 #sidebar {
@@ -426,7 +450,6 @@ select:focus {
     margin-bottom: 30px;
 }
 
-
 .section-label {
     font-size: 20px;
     font-weight: 100;
@@ -438,21 +461,38 @@ select:focus {
 .upload-box {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 5px;
 }
 
+/* File input */
+.file-input {
+    font-size: 13px;
+    color: #555;
+    border: none;
+    outline: none;
+    
+}
+
+/* Hide default Choose File button */
+.file-input::-webkit-file-upload-button {
+    display: none;
+}
+.file-input::file-selector-button {
+    display: none;
+}
+
+/* Custom upload button */
 .upload-btn {
     padding: 8px 18px;
-    border: 1px solid #ff4d4f;
-    color: #ff4d4f;
     border-radius: 20px;
     cursor: pointer;
     font-size: 13px;
+    color: #ff4d4f;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
 }
 
-.upload {
-    padding-right: 10px;
-}
 
 .file-text {
     font-size: 12px;
@@ -542,32 +582,62 @@ select:focus {
     color: #00AF27;
 }
 
-
-.tabs {
-    display: flex;
-    gap: 30px;
-    border-bottom: 1px solid #eee;
+.tab {
+    overflow: hidden;
+    border-bottom: 1px solid #ADADAD;
 }
-
-.tabs span {
-    padding-bottom: 10px;
-    font-size: 13px;
-    color: #999;
+ 
+.tab button {
+    background-color: inherit;
+    float: left;
+    border: none;
+    outline: none;
     cursor: pointer;
+    padding: 10px 20px;
+    letter-spacing: 0px;
+}
+ 
+.tab button.active2 {
+    border-bottom: 2px solid #C8242F;
+    color: #C8242F;
+}
+ 
+#Tab-1 {
+    display: block;
+}
+ 
+.tabcontent {
+    display: none;
+    padding: 30px 0;
+    color: #3E3E3E;
+    opacity: 1;
 }
 
-.tabs .active {
-    color: #d32f2f;
-    border-bottom: 2px solid #d32f2f;
+/* Base button */
+.cta-btn {
+    border: 1px solid #dc3545;
+    color: #dc3545;
+    background-color: transparent;
 }
 
-.tab-content {
-    font-size: 13px;
-    margin-top: 15px;
-    color: #777;
-    line-height: 1.6;
+/* Active (red filled) */
+.cta-btn.active {
+    background-color: #dc3545;
+    color: #fff;
+    border-color: #dc3545;
 }
 
+/* Inactive hover – KEEP same look */
+.cta-btn:not(.active):hover {
+    background-color: transparent;
+    color: #dc3545;
+    border-color: #dc3545;
+}
+
+/* Optional: remove focus outline jump */
+.cta-btn:focus {
+    box-shadow: none;
+}
 
 
 /* Media Queries */
@@ -650,6 +720,21 @@ select:focus {
 
     .icon-size {
         height: 25px;
+    }
+
+    .icon-sm{
+        height: 25px;
+    }
+
+    #sidebar {
+        position: fixed;
+        top: 56px;
+        left: -270px;
+        z-index: 1000;
+    }
+
+    #sidebar.show {
+        left: 0;
     }
 
     .sidebar-margin {
