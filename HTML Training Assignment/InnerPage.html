@@ -51,13 +51,13 @@
                                 <span class="close-search" id="closeSearch">✕</span>
                             </div>
 
-                            <form class="d-none d-sm-flex ms-lg-4">
+                            <form class="d-none d-sm-flex ms-lg-4 search-width">
                                 <input class="form-control ms-lg-4" type="search" placeholder="Search">
                             </form>
 
                         </div>
 
-                        <div class="d-flex align-items-center">
+                        <div class="padding-section d-flex align-items-center">
 
                             <img src="Images/notification-icon.svg" class="icon-sm icon-size mx-2">
 
@@ -146,7 +146,7 @@
             <main class="flex-grow-1 main-margin overflow-auto mt-2">
                 <div class="hero-section w-100">
                     <div>
-                        <div class="fs-3 fw-medium ms-2">Analysis</div>
+                        <div class="fs-3 fw-medium ms-2 mb-3">Analysis</div>
                     </div>
 
                     <div class="card border border-0">
@@ -205,9 +205,9 @@
                         <h3>Three Column</h3>
 
                         <div class="grid-3">
-                            <div class="form-floating">
-                                <input type="text" class="form-control" id="floatingInput" placeholder="Name">
-                                <label for="floatingInput">Name</label>
+                            <div class="floating ">
+                                <label>Focus</label>
+                                <input type="text" class="form-control floating-height border-danger" id="floatingInput" placeholder="">
                             </div>
 
                             <div class="form-floating">
@@ -229,14 +229,16 @@
                         <div class="grid-4">
 
                             <div class="form-floating">
-                                <input type="text" class="form-control" id="floatingInput" placeholder="Designation"
+                                <input type="text" class="form-control border-danger mb-2" id="floatingInput" placeholder="Designation"
                                     value="UI Designer">
-                                <label for="floatingInput">Designation</label>
+                                <label for="floatingInput" class="text-danger">Designation</label>
+                                    <div class="valid-text text-danger ms-3">Enter Valid data</div>
                             </div>
-
+                            
                             <div class="form-floating">
-                                <input type="text" class="form-control" id="floatingInput" placeholder="Name">
+                                <input type="text" class="form-control mb-2" id="floatingInput" placeholder="Name">
                                 <label for="floatingInput">Name</label>
+                                    <div class="valid-text ms-3">Enter your full name as per ID</div>
                             </div>
 
                             <div class="form-floating">
@@ -264,7 +266,8 @@
 
                             <div class="upload-box">
 
-                                <label for="fileInput" class="upload-btn btn border-danger px-3 py-2 rounded-pill">
+                                <label for="fileInput"
+                                    class="upload-box upload-btn btn border-danger text-danger px-3 py-2 rounded-pill">
                                     <img src="Images/cloud-upload-icon.svg" alt="">
                                     <span>Upload</span>
                                 </label>
@@ -338,7 +341,7 @@
 
                         <div class="element-block">
                             <label class="section-label fs-4 fw-medium">Call to action</label>
-                        
+
                             <div class="inline d-flex align-items-center gap-2 gap-md-3">
                                 <button class="btn cta-btn active px-3 py-1 px-md-4 py-md-2 rounded-pill">
                                     Primary
@@ -348,24 +351,9 @@
                                 </button>
                             </div>
                         </div>
-                        
-<!-- 
-                        <div class="element-block">
-                            <label class="section-label fs-4 fw-medium">Call to action</label>
+                    </div>
 
-                            <div class="inline g-5 d-none d-md-block">
-                                <button class="btn bg-danger text-white px-4 py-2 rounded-pill me-3">Primary</button>
-                                <button
-                                    class="btn border border-danger outline text-danger px-4 py-2 rounded-pill">Secondary</button>
-                            </div>
-
-                            <div class="inline d-block d-md-none">
-                                <button class="btn bg-danger text-white px-3 py-1 rounded-pill me-1">Primary</button>
-                                <button
-                                    class="btn border border-danger outline text-danger px-3 py-1 rounded-pill">Secondary</button>
-                            </div>
-                        </div> -->
-
+                    <div class="card border border-0">
                         <div class="element-block">
                             <label class="section-label fs-4 fw-medium">Tabs</label>
 
@@ -376,32 +364,33 @@
                             </div>
 
                             <div id="Tab-1" class="tabcontent">
-                                <span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorem, dignissimos!
-                                    Molestias veniam possimus voluptas laudantium nostrum deleniti aspernatur quaerat
-                                    quis, quidem quod id vel aliquid aperiam vero vitae in officia maxime maiores esse
-                                    assumenda nam voluptatibus reprehenderit fugiat! Rerum, laboriosam sint omnis
-                                    accusantium possimus repellendus corporis distinctio atque soluta architecto!</span>
+                                <span>Accusantium repudiandae inventore quo, amet a unde aperiam dolor voluptates soluta
+                                    distinctio quod quidem sed. Dolorem, perferendis. Repellat rem adipisci maxime
+                                    voluptatibus beatae, sint, excepturi accusantium dolores distinctio itaque
+                                    repudiandae eligendi tempora cumque doloremque consectetur, odit provident. A
+                                    deserunt totam nihil at error repellat? Culpa, commodi incidunt? Totam,
+                                    fugit Neque eligendi.</span>
                             </div>
 
                             <div id="Tab-2" class="tabcontent">
-                                <span>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsa modi beatae quo,
-                                    blanditiis consectetur voluptate aspernatur veniam officiis, laboriosam nesciunt
-                                    accusantium dolor exercitationem et voluptatum excepturi eos sit, quidem
-                                    dignissimos.</span>
+                                <span>Ipsam odio in. Dolorum veniam, sunt libero neque earum voluptatem enim at
+                                    sapiente eligendi aliquid, consectetur voluptas! Quaerat facere iure debitis neque
+                                    iusto labore incidunt quis odio nam enim aperiam, culpa, voluptatum quasi assumenda
+                                    quidem suscipit autem? Neque eligendi harum voluptate corporis veritatis ut
+                                    necessitatibus illo aliquam illum? Minus ab maiores quasi veritatis corporis cum
+                                    eligendi ipsa</span>
                             </div>
 
                             <div id="Tab-3" class="tabcontent">
-                                <span>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Et aspernatur vero
-                                    sapiente saepe, illum beatae omnis voluptatum a porro esse quaerat iusto sit, eius
-                                    nisi ea, voluptate neque praesentium quisquam similique assumenda consequatur.
-                                    Incidunt quam ipsam temporibus laborum perferendis eligendi cum odio, fugit odit
-                                    maiores asperiores ad sapiente illo, culpa obcaecati velit possimus a? Nam
-                                    perspiciatis maiores dicta? Doloribus vel ab vero porro consectetur accusamus
-                                    veritatis fuga iusto illo tempore?</span>
+                                <span>Accusantium repudiandae inventore quo, amet a unde aperiam dolor voluptates soluta
+                                    distinctio quod quidem sed. Dolorem, perferendis. Repellat rem adipisci maxime
+                                    voluptatibus beatae, sint, excepturi accusantium dolores distinctio itaque
+                                    repudiandae eligendi tempora cumque doloremque consectetur, odit provident. A
+                                    deserunt totam nihil at error repellat? Culpa, commodi incidunt? Totam,
+                                    fugit Neque eligendi.</span>
                             </div>
 
                         </div>
-
                     </div>
 
                 </div>
